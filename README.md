@@ -9,11 +9,11 @@
 
 ## 🧑‍💻 About Me
 
-Backend-leaning web developer based in Indonesia. I build REST APIs, automation tooling, and web ports of software that was never meant to run in a browser. Most of my work starts as a real annoyance — a scraper that had to exist, a course dashboard that needed automating, a dead game that deserved one more run.
+Mahasiswa Informatika di Universitas Jenderal Achmad Yani, Cimahi. Sehari-hari membangun sisi backend: REST API, alur otomasi, dan tool kecil yang menyelesaikan masalah nyata — dari scraper data, otomasi dashboard kampus, sampai mem-porting aplikasi dan game lama supaya bisa jalan lagi di browser.
 
-- 🔭 **Now:** Laravel, Python (Flask/FastAPI), Cloudflare Workers, self-hosted infra on Proxmox/LXC
-- 🧩 **Also into:** reverse engineering, game preservation, security research
-- 🌐 **Portfolio:** [raflylabs.com](https://raflylabs.com/)
+- 🔭 **Fokus sekarang:** Laravel, Python (Flask/FastAPI), Cloudflare Workers, infra self-hosted (Proxmox/LXC)
+- 🧩 **Juga menekuni:** reverse engineering, preservasi game, riset keamanan web
+- 🌐 **Portofolio:** [raflylabs.com](https://raflylabs.com/)
 
 ---
 
@@ -51,14 +51,14 @@ Backend-leaning web developer based in Indonesia. I build REST APIs, automation 
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
+| Project | Fungsinya | Stack |
 |---|---|---|
-| **[SnatchVid](https://github.com/Apewww/SnatchVid)** | Multi-platform video downloader (YouTube, TikTok, Instagram) with CLI + web UI | Python, FastAPI, yt-dlp |
-| **[vibedev](https://github.com/Apewww/vibedev)** | AI PRD generator that turns a rough idea into a spec coding agents can execute | TypeScript |
-| **[RatingLy](https://github.com/Apewww/RatingLy)** | Rating & review platform built for a software implementation course | PHP, Laravel, Blade |
-| **[SIGIZI-Nasional](https://github.com/Apewww/SIGIZI-Nasional)** | Geospatial dashboard for monitoring nutrition programme coverage across Indonesia | JavaScript |
-| **[esport-manager-role-detector](https://github.com/Apewww/esport-manager-role-detector)** | OCR-based player stat scanner and tactical role detector for a football manager game | Python, OpenCV, Tesseract, Flask |
-| **[pddikti-clone](https://github.com/Apewww/pddikti-clone)** | PDDikti data toolkit — Python CLI plus a 1:1 web portal replica | Python, JavaScript |
+| **[SnatchVid](https://github.com/Apewww/SnatchVid)** | Pengunduh video multi-platform (YouTube, TikTok, Instagram) — CLI + web UI | Python, FastAPI, yt-dlp |
+| **[vibedev](https://github.com/Apewww/vibedev)** | Generator PRD berbasis AI: ide kasar jadi spesifikasi yang siap dieksekusi coding agent | TypeScript |
+| **[RatingLy](https://github.com/Apewww/RatingLy)** | Platform rating & review untuk tugas besar mata kuliah Implementasi Perangkat Lunak | PHP, Laravel, Blade |
+| **[SIGIZI-Nasional](https://github.com/Apewww/SIGIZI-Nasional)** | Dashboard geospasial pemantau cakupan program gizi (MBG) di Indonesia | JavaScript |
+| **[esport-manager-role-detector](https://github.com/Apewww/esport-manager-role-detector)** | Scanner statistik pemain berbasis OCR + deteksi peran taktis untuk game football manager | Python, OpenCV, Tesseract, Flask |
+| **[pddikti-clone](https://github.com/Apewww/pddikti-clone)** | Toolkit data PDDikti — CLI Python + replika web portal 1:1 | Python, JavaScript |
 
 ---
 
